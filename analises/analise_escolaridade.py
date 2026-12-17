@@ -65,4 +65,3 @@ def analisa_escolaridade(df):
     ) * 100
 
     return tabela, percentual
-
