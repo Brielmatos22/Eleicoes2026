@@ -1,1 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Arquivos de dados (podem ser grandes)
 *.csv
+
+# Arquivos locais e do sistema
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
